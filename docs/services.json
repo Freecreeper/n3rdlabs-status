@@ -62,6 +62,14 @@
       "about": "Studio site",
       "link": "https://n3rdlabs.dev",
       "checks": [{ "label": "site", "url": "https://n3rdlabs.dev/" }]
+    },
+    {
+      "id": "insecurewebsite",
+      "name": "insecurewebsite.com",
+      "group": "Websites",
+      "about": "Gag site",
+      "link": "https://insecurewebsite.com",
+      "checks": [{ "label": "site", "url": "https://insecurewebsite.com/" }]
     }
   ]
 }
