@@ -252,6 +252,16 @@
       "end": "2026-11-11T23:10:00-05:00",
       "details": "Deploying an update (iPhone pop-out calls). Lodge restarts; calls drop and reconnect on their own.",
       "finishedAt": "2026-11-11T23:06:37-05:00"
+    },
+    {
+      "id": "2026-12-04-lodge-pr-87-1740",
+      "title": "Lodge update",
+      "services": [
+        "lodge"
+      ],
+      "start": "2026-12-04T17:40:00-05:00",
+      "end": "2026-12-04T17:50:00-05:00",
+      "details": "Deploying an update (data saver for calls on mobile data). Lodge restarts; calls drop and reconnect on their own."
     }
   ]
 }
