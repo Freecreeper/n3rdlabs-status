@@ -1,0 +1,116 @@
+{
+ "checkedAt": "2026-12-05T17:00:19.840Z",
+ "services": {
+  "the-button": {
+   "state": "up",
+   "ms": 132,
+   "checks": [
+    {
+     "label": "app",
+     "ok": true,
+     "code": 200
+    }
+   ],
+   "since": "2026-10-22T19:08:26.709Z"
+  },
+  "scoreboard": {
+   "state": "up",
+   "ms": 132,
+   "checks": [
+    {
+     "label": "app",
+     "ok": true,
+     "code": 200
+    }
+   ],
+   "since": "2026-11-15T22:10:09.915Z"
+  },
+  "lodge": {
+   "state": "up",
+   "ms": 229,
+   "checks": [
+    {
+     "label": "app",
+     "ok": true,
+     "code": 200
+    },
+    {
+     "label": "backend",
+     "ok": true,
+     "code": 200
+    },
+    {
+     "label": "old address",
+     "ok": true,
+     "code": 200
+    }
+   ],
+   "since": "2026-11-15T22:30:13.594Z"
+  },
+  "nerdnav": {
+   "state": "up",
+   "ms": 142,
+   "checks": [
+    {
+     "label": "page",
+     "ok": true,
+     "code": 200
+    }
+   ],
+   "since": "2026-11-15T22:15:09.834Z"
+  },
+  "king56bob": {
+   "state": "up",
+   "ms": 153,
+   "checks": [
+    {
+     "label": "site",
+     "ok": true,
+     "code": 200
+    }
+   ],
+   "since": "2026-11-15T22:25:17.679Z"
+  },
+  "brewbook": {
+   "state": "up",
+   "ms": 138,
+   "checks": [
+    {
+     "label": "app",
+     "ok": true,
+     "code": 200
+    },
+    {
+     "label": "backend",
+     "ok": true,
+     "code": 200
+    }
+   ],
+   "since": "2026-11-15T22:35:10.921Z"
+  },
+  "n3rdlabs": {
+   "state": "up",
+   "ms": 189,
+   "checks": [
+    {
+     "label": "site",
+     "ok": true,
+     "code": 200
+    }
+   ],
+   "since": "2026-12-04T20:05:11.872Z"
+  },
+  "insecurewebsite": {
+   "state": "up",
+   "ms": 203,
+   "checks": [
+    {
+     "label": "site",
+     "ok": true,
+     "code": 200
+    }
+   ],
+   "since": "2026-11-29T04:31:07.375Z"
+  }
+ }
+}
