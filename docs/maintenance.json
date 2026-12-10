@@ -263,6 +263,16 @@
       "end": "2026-12-04T17:50:00-05:00",
       "details": "Deploying an update (data saver for calls on mobile data). Lodge restarts; calls drop and reconnect on their own.",
       "finishedAt": "2026-12-04T17:46:12-05:00"
+    },
+    {
+      "id": "2026-12-10-lodge-pr-88-0100",
+      "title": "Lodge update",
+      "services": [
+        "lodge"
+      ],
+      "start": "2026-12-10T01:00:00-05:00",
+      "end": "2026-12-10T01:10:00-05:00",
+      "details": "Deploying an update: photos, edits and polls in chat. Lodge restarts; calls drop and reconnect on their own."
     }
   ]
 }
