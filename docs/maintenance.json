@@ -285,6 +285,16 @@
       "end": "2026-12-10T10:00:00-05:00",
       "details": "Postponed: the update didn’t go out in this window and nothing restarted. A new time will be posted.",
       "finishedAt": "2026-12-10T10:00:00-05:00"
+    },
+    {
+      "id": "2026-12-10-lodge-pr-88-1050",
+      "title": "Lodge update",
+      "services": [
+        "lodge"
+      ],
+      "start": "2026-12-10T10:50:00-05:00",
+      "end": "2026-12-10T11:00:00-05:00",
+      "details": "Deploying an update: photos, edits and polls in chat. Lodge restarts; calls drop and reconnect on their own."
     }
   ]
 }
