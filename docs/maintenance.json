@@ -304,8 +304,8 @@
         "lodge"
       ],
       "start": "2026-12-14T11:40:00-05:00",
-      "end": "2026-12-14T11:50:00-05:00",
-      "details": "Deploying an update. Lodge restarts; calls drop and reconnect on their own."
+      "end": "2026-12-14T12:10:00-05:00",
+      "details": "Deploying two updates back to back. Lodge may restart twice; calls drop and reconnect on their own."
     }
   ]
 }
