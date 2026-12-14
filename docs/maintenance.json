@@ -296,6 +296,16 @@
       "end": "2026-12-10T10:50:00-05:00",
       "details": "Deploying an update: photos, edits and polls in chat. Lodge restarts; calls drop and reconnect on their own.",
       "finishedAt": "2026-12-10T10:46:08-05:00"
+    },
+    {
+      "id": "2026-12-14-lodge-pr-90-1140",
+      "title": "Lodge update",
+      "services": [
+        "lodge"
+      ],
+      "start": "2026-12-14T11:40:00-05:00",
+      "end": "2026-12-14T11:50:00-05:00",
+      "details": "Deploying an update. Lodge restarts; calls drop and reconnect on their own."
     }
   ]
 }
