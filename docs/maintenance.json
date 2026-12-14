@@ -316,6 +316,7 @@
       ],
       "start": "2026-12-14T17:20:00-05:00",
       "end": "2026-12-14T17:50:00-05:00",
+      "finishedAt": "2026-12-14T17:38:01-05:00",
       "details": "Deploying two updates back to back: an opt-in for emails from the creator, then an email backup for the admin page. Lodge may restart twice; calls drop and reconnect on their own."
     }
   ]
