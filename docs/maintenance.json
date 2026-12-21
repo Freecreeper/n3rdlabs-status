@@ -318,6 +318,16 @@
       "end": "2026-12-14T17:50:00-05:00",
       "finishedAt": "2026-12-14T17:38:01-05:00",
       "details": "Deploying two updates back to back: an opt-in for emails from the creator, then an email backup for the admin page. Lodge may restart twice; calls drop and reconnect on their own."
+    },
+    {
+      "id": "2026-12-21-lodge-pr-94-1520",
+      "title": "Lodge update",
+      "services": [
+        "lodge"
+      ],
+      "start": "2026-12-21T15:20:00-05:00",
+      "end": "2026-12-21T15:35:00-05:00",
+      "details": "Deploying an update to Lodge's public pages. Lodge restarts; calls drop and reconnect on their own."
     }
   ]
 }
